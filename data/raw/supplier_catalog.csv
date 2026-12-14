@@ -1,0 +1,12 @@
+sku,supplier_name,cost_currency,cost_price,lead_time_days,last_restock_date
+AUD-IEM-001,PT Distribusi Audio Asia,USD,52.00,14,2026-11-15
+AUD-IEM-002,Shure Indo Authorized,USD,68.00,21,2026-11-10
+AUD-HDP-001,Sony Indonesia Dist,IDR,4100000,7,2026-11-20
+AUD-HDP-002,Sennheiser Pro Indo,USD,255.00,21,2026-10-28
+AUD-HDP-003,Audio-Technica Nusantara,IDR,1650000,10,2026-11-18
+AUD-DAC-001,PT Distribusi Audio Asia,USD,135.00,14,2026-11-12
+AUD-DAC-002,PT Distribusi Audio Asia,USD,34.00,14,2026-11-25
+AUD-SPK-001,Harman Kardon Indo,IDR,1750000,7,2026-11-22
+AUD-SPK-002,Harman Kardon Indo,USD,210.00,18,2026-11-05
+AUD-MIC-001,Shure Indo Authorized,USD,280.00,21,2026-10-30
+AUD-MIC-002,Audio-Technica Nusantara,IDR,1050000,10,2026-11-19
