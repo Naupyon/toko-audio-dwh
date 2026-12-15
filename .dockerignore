@@ -1,0 +1,24 @@
+# Git & GitHub
+.git
+.gitignore
+.gitattributes
+
+# Virtual Environment & Cache Python
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Kredensial & Environment Lokal
+.env
+.streamlit/secrets.toml
+
+# Konfigurasi Editor & OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# File Dokumentasi & Compose
+README.md
+docker-compose.yml
